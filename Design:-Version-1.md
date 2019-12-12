@@ -20,6 +20,7 @@ no changes
   * Change Application name
   * Change between open and closed group system (open = everybody can register, closed = only Admins can register new people)
 * Admins can register new people
+* Admins can modify dictionaries
 
 # Dashboard
 * Tile with the number of samples (links to the sample list)
@@ -31,3 +32,7 @@ no changes
 * Timestamps (created/updated) for samples
 * Timestamp (created/updated) for datasets
 
+# Datasets
+* Add an option to link a dataset to another dataset that link has a type (dictionary controlled)
+  * Replicate
+  * Same project
