@@ -3,7 +3,9 @@ Aim of the project is the creation of a web database system for the archival and
 
 # Architecture
 The following diagram summarizes the suggested architecture of the system. It consists of two independent web applications that communicate with each other using RESTful web services.
- 
+
+![Architecture](https://github.com/ReneRanzinger/IFEDS-frontend/blob/master/doc/architecture.png) 
+
 # Public data access
 ## Start/Overview page
 This webpage is the entry point to the system and list all available data sets and some key information. Similar to the [GlycoStore](https://www.glycostore.org/collections) frontpage. Each of the data sets has a link to the individual data set details page (see below).
