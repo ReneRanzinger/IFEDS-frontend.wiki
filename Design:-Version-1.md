@@ -4,9 +4,6 @@ This version is an extension of the [[prototype|Design:-Prototype]] to make it a
 * Application will have a logo in the top left corner which can also be changed when setting up a system
 * Application has a name that can be changed
 
-# Public interface
-no changes
-
 # Account management
 * Two permission levels (Admin, user)
 * Sign up page (if its an open system)
